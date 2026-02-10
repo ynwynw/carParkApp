@@ -1,0 +1,87 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">充电站编号</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.chongdianzhanbianhao==true}}"  placeholder="充电站编号" model:value="{{chongdianzhanbianhao}}" />
+</view>
+<view class="item-box"    bindtap="uploadtupian">
+<view   class="item-label">图片</view>
+<image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label">小时价格</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xiaoshijiage==true}}"  placeholder="小时价格" model:value="{{xiaoshijiage}}" />
+</view>
+<view class="item-box">
+<view class="item-label">剩余电量</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.shengyudianliang==true}}"  placeholder="剩余电量" model:value="{{shengyudianliang}}" />
+</view>
+<view class="item-box">
+<view class="item-label">位置</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.weizhi==true}}"  placeholder="位置" model:value="{{weizhi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">充电桩数量</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.chongdianzhuangshuliang==true}}"  placeholder="充电桩数量" model:value="{{chongdianzhuangshuliang}}" />
+</view>
+<view class="item-box">
+<view class="item-label">设备类型</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.shebeileixing==true}}"  placeholder="设备类型" model:value="{{shebeileixing}}" />
+</view>
+<view class="item-box">
+<view class="item-label">预约小时</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yuyuexiaoshi==true}}"  placeholder="预约小时" model:value="{{yuyuexiaoshi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">账号</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.zhanghao==true}}"  placeholder="账号" model:value="{{zhanghao}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">退款时间</view>
+<view class="down-item-picker"  bindtap="ontuikuanshijianTap">
+<view class="item-input" >{{tuikuanshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showtuikuanshijian}}" bind:dateHandler="tuikuanshijianTap"></com-date>
+<view class="item-box">
+<view class="item-label">退款金额</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.tuikuanjine==true}}"  placeholder="退款金额" model:value="{{tuikuanjine}}" />
+</view>
+<view class="item-box">
+<view class="item-label">车辆名称</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.cheliangmingcheng==true}}"  placeholder="车辆名称" model:value="{{cheliangmingcheng}}" />
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

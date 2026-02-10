@@ -1,0 +1,61 @@
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+                    <swiper indicator-dots="{{false}}" autoplay="{{false}}"
+                            interval="{{5000}}" class="swiper"
+                            vertical="{{false}}" interval="{{5000}}"
+                            duration="{{500}}" indicator-color='#f56c6c30'
+                            indicator-active-color="#f56c6c"
+                            autoplay="{{false}}" circular="{{false}}">
+                        <swiper-item class="swiper-item" wx:for="{{picture}}" bindtap="previewImgTap" data-currenturl="{{baseURL}}{{item}}"  wx:key="index">
+                            <image wx:if="{{item.length > 1}}" src="{{baseURL}}{{item}}" mode="aspectFit" class="swiper-img"></image>
+                            <view wx:if="$conf.menu.flag" class="swiper-title">{{item.title}}</view>
+                        </swiper-item>
+                    </swiper>
+        <view class="detail-box">
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">充电站编号：</view>
+                        <view class="detail-item-text">{{detailList.chongdianzhanbianhao}}</view>
+                    </view>
+                                                                                                    <view class="detail-item-box">
+                        <view class="detail-item-label">小时价格：</view>
+                                                <view class="detail-item-text">{{detailList.xiaoshijiage}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">剩余电量：</view>
+                                                <view class="detail-item-text">{{detailList.shengyudianliang}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">位置：</view>
+                                                <view class="detail-item-text">{{detailList.weizhi}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">充电桩数量：</view>
+                                                <view class="detail-item-text">{{detailList.chongdianzhuangshuliang}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">设备类型：</view>
+                                                <view class="detail-item-text">{{detailList.shebeileixing}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">预约小时：</view>
+                                                <view class="detail-item-text">{{detailList.yuyuexiaoshi}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">账号：</view>
+                                                <view class="detail-item-text">{{detailList.zhanghao}}</view>
+                    </view>
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">车辆名称：</view>
+                                                <view class="detail-item-text">{{detailList.cheliangmingcheng}}</view>
+                    </view>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                    </view>
+
+        <view class="operate-box">
+                                                                                                                                                                                                            
+            
+        </view>
+    </view>
+
+
+</view>
